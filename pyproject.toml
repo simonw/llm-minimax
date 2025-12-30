@@ -1,6 +1,6 @@
 [project]
 name = "llm-minimax"
-version = "0.1"
+version = "0.2"
 description = "LLM plugin for accessing MiniMax models via their API"
 readme = "README.md"
 authors = [{name = "Simon Willison"}]

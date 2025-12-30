@@ -21,6 +21,11 @@ class AsyncMiniMax(AsyncClaudeMessages):
 @llm.hookimpl
 def register_models(register):
     register(
+        MiniMax("MiniMax-M2.1", base_url="https://api.minimax.io/anthropic"),
+        AsyncMiniMax("MiniMax-M2.1", base_url="https://api.minimax.io/anthropic"),
+        aliases=("m2.1",),
+    )
+    register(
         MiniMax("MiniMax-M2", base_url="https://api.minimax.io/anthropic"),
         AsyncMiniMax("MiniMax-M2", base_url="https://api.minimax.io/anthropic"),
         aliases=("m2",),
