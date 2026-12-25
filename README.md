@@ -22,9 +22,9 @@ Set the API key using:
 llm keys set minimax
 # Paste key here
 ```
-Run MiniMax M2 like this:
+Run MiniMax M4 like this:
 ```bash
-llm -m m2 "Tell me about yourself"
+llm -m m4 "Tell me about yourself"
 ```
 ## Development
 
